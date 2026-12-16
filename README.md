@@ -31,6 +31,7 @@ Nenhum LLM atua como verificador no laço de geração.
 | `anotacao/` | As três planilhas dos avaliadores, **em branco** |
 | `docs/PRE_REGISTRO.md` | Hipóteses, condições, medidas e análises, registradas antes da leitura do corpus |
 | `docs/GUIA_AVALIADOR.md` | Guia entregue aos avaliadores humanos |
+| `docs/EXEMPLO.md` | Exemplo de ponta a ponta de uma narrativa em C3: premissa, estado inicial, eventos, um delta recusado e corrigido, e a narrativa final |
 
 ## Condições e nomes nos arquivos
 
